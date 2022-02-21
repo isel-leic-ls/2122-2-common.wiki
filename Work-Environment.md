@@ -70,10 +70,10 @@ The "src /" folder contains all source files, i.e. files created by the developm
 
 Each of these folders is subdivided into the following folders:
 
-* "... / java" with Java source files
+* "... / kotlin" with Kotlin source files
 * "... / sql" with files containing SQL scripts
 
-The internal structure of the "... / java" folders corresponds to the adopted "packages" structure.
+The internal structure of the "... / kotlin" folders corresponds to the adopted "packages" structure.
 
 ### "build/" folder
 
