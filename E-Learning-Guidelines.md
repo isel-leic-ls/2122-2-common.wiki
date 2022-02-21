@@ -1,5 +1,3 @@
-# E-learning guide
-
 This document contains a set of guidelines on the proper use of the available e-learning tools.
 
 
