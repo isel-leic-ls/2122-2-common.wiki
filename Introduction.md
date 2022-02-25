@@ -2,7 +2,7 @@
 
 ## Goals
 
-* Consolidate and exercise previous courses in the area of ​​software development, namely Object Oriented Programming, Information Systems 1 and Algorithms and Data Structures.
+* Consolidate and exercise previous courses in the area of ​​software development, namely Software Development Techniques, Algorithms and Data Structures and Introduction to Information Systems
 * Acquisition of experience in the development and organization of medium-sized software projects.
 
 ## Work Plan
