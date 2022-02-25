@@ -4,7 +4,7 @@
 
 [Work environment](work-environment)
 
-[PostgreSQL](postgres)
+[PostgreSQL](PostgreSQL)
 
 [E-Learning Guidelines](e-learning-guidelines)
 
