@@ -24,7 +24,7 @@ Weeks are considered to start on Monday and to end on Saturdays.
 - W3 - 21/3 - 26/03
   - Phase 1.
 
-- W4 - 28/3 - 02/04
+- W4 - 28/3 - 02/04 - Remote
   - Phase 1.
 
 - W5 - 4/4 - 09/04
@@ -32,25 +32,24 @@ Weeks are considered to start on Monday and to end on Saturdays.
   - Phase 1 delivery.
 
 - W6 - 11/04 - 17/04
-  - Introduction to the HTML language.
+  - Introduction to Single Page Applications(SPA).
   - Phase 2.
 
-- W7 - 18/04 - 23/04
-  - Phase 2.
+- W7 - 18/04 - 23/04 - Remote
+  - Phase 2. 
 
 - W8 - 25/04 - 30/04
   - Phase 2.
   - Phase 2 delivery.
 
 - W9 - 02/05 - 07/05
-  - Project demonstrations.
-  - Introduction to the Web architecture and the HTTP protocol.
+  - Project demonstrations
+  - Evaluations
 
 - W10 - 09/05 - 14/05
-  - Evaluations
   - Phase 3.
 
-- W11 - 16/05 - 21/05
+- W11 - 16/05 - 21/05 - Remote
   - Phase 3.
 
 - W12 - 23/05 - 28/05
@@ -61,7 +60,7 @@ Weeks are considered to start on Monday and to end on Saturdays.
   - Using Heroku to host applications.
   - Phase 4.
 
-- W14 - 06/06 - 11/06
+- W14 - 06/06 - 11/06 - Remote
   - Phase 4.
 
 - W15 - 13/06 - 18/06
