@@ -3,7 +3,9 @@ This document contains a set of guidelines on the proper use of the available e-
 
 ## Slack
 
-The Slack workspace is named `isel-leic-ls-2122-2` and the invitation URL is https://join.slack.com/t/isel-leic-ls-2122-2/shared_invite/zt-14optwgfr-QuTE5S9J49u4ckol39NKKg
+The Slack workspace is named `isel-leic-ls-2122-2`
+
+Slack Invitation URL is https://join.slack.com/t/isel-leic-ls-2122-2/shared_invite/zt-14optwgfr-QuTE5S9J49u4ckol39NKKg
 
 This Slack workspace will only be monitored by the teaching staff during the scheduled lecture hours and eventual additional _office-hours_ (i.e. extra time slots booked outside the regular scheduled lecture hours).
 
