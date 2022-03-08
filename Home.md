@@ -11,5 +11,3 @@
 [JDBC Notes](JDBC)
 
 ---
-
-[Phase 0](phase-0)
