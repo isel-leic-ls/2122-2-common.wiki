@@ -11,8 +11,8 @@
 
 ## Repository and Wiki
 
-* Course global Git Repository: <https://github.com/isel-leic-ls/2021-2-common>
-* Course global Wiki: <https://github.com/isel-leic-ls/2021-2-common/wiki>
+* Course global Git Repository: <https://github.com/isel-leic-ls/2122-2-common>
+* Course global Wiki: <https://github.com/isel-leic-ls/2122-2-common/wiki>
 
 ## Git 
 
