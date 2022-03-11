@@ -3,7 +3,7 @@ Example:
 * g00 - lfalcao-isel, fbfreitas, Baitle
 * g01 - Cors00, joaonunatingscode, username3
 * g02 - manuelchenriques, Goku-maker, username3
-* g03 - username1, username2, username3
+* g03 - RodrigoNevesISEL, Matos16, username3
 * g04 - username1, username2, username3
 * g05 - username1, username2, username3
 * g06 - username1, username2, username3
