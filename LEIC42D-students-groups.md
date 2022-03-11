@@ -5,7 +5,7 @@ Example:
 * g02 - manuelchenriques, Goku-maker, username3
 * g03 - RodrigoNevesISEL, Matos16, username3
 * g04 - franciscocostalap, TeoPienescu, TiagoJFil
-* g05 - username1, username2, username3
+* g05 - RaulVonSantos, someunknownguy, NunoBartolomeu
 * g06 - username1, username2, username3
 * g07 - username1, username2, username3
 * g00 - username1, username2, username3
