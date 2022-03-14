@@ -6,7 +6,7 @@ Example:
 * g03 - RodrigoNevesISEL, Matos16, username3
 * g04 - franciscocostalap, TeoPienescu, TiagoJFil
 * g05 - RaulVonSantos, someunknownguy, NunoBartolomeu
-* g06 - tiagorocha18, silva137, username3
+* g06 - tiagorocha18, silva137, joaoRocha-47196 (por colocar)
 * g07 - opracilop, psilva20019, username3
 * g00 - username1, username2, username3
 * g08 - username1, username2, username3
