@@ -5,4 +5,5 @@ Example:
 * g01 - p4ulor, RaulJCS5, Gardete
 * g02 - martimparente, bfccosta, 41784-josetavares
 * g03 - hmaugusto, peufemia
+* g04 - 29243HugoJesus, slms-cloud
 ---
