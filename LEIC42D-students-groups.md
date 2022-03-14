@@ -11,7 +11,7 @@ Example:
 * g00 - username1, username2, username3
 * g08 - username1, username2, username3
 * g09 - username1, username2, username3
-* g10 - jorgepires46023, joaopinto339, username3
+* g10 - jorgepires46023, joaopinto339, (Rosario)
 * g11 - username1, username2, username3
 * g12 - username1, username2, username3
 ---
