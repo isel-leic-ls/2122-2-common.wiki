@@ -3,6 +3,6 @@ Example:
 
 * g00 - lfalcao-isel, fbfreitas, Baitle
 * g01 - p4ulor, RaulJCS5, Gardete
-* g02 - martimparente, bfccosta, jose
+* g02 - martimparente, bfccosta, 41784-josetavares
 * g03 - hmaugusto, peufemia
 ---
