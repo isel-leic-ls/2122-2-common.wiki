@@ -8,7 +8,7 @@ Example:
 * g05 - RaulVonSantos, someunknownguy, NunoBartolomeu
 * g06 - tiagorocha18, silva137, joaoRocha-47196 (por colocar)
 * g07 - opracilop, psilva20019, username3
-* g08 - Ricardo-Bernardino-dev, username2, username3
+* g08 - Ricardo-Bernardino-dev, TiagoRibeiro47612, username3
 * g09 - username1, username2, username3
 * g10 - jorgepires46023, joaopinto339, (Rosario)
 * g11 - username1, username2, username3
