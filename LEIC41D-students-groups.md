@@ -5,7 +5,7 @@ Example:
 * g01 - diogompf, PatriciaSTSantos, Andr3-Jardim
 * g02 - MiguelRocha2001, AndreSantos0, afonso-cabaco
 * g03 - Andre-J3sus, devandrepascoa, Nyckoka
-* g04 - ISEL-48279-AndreGomes, danielpina29, j3z-apps
+* g04 - ISEL-48279-AndreGomes, danielpina29, 48302-DiogoJesus
 * g05 - Henriquess19, JoaoMagalhaes23
 , username3
 * g06 - username1, username2, username3
