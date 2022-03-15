@@ -2,7 +2,7 @@
 
 ## Goals
 
-* Consolidate and exercise previous courses in the area of ​​software development, namely Software Development Techniques, Algorithms and Data Structures and Introduction to Information Systems
+* Consolidate and exercise previous courses in the area of ​​software development, namely Software Development Techniques, Introduction to Web Programming and Introduction to Information Systems
 * Acquisition of experience in the development and organization of medium-sized software projects.
 
 ## Work Plan
