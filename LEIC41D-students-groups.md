@@ -8,7 +8,7 @@ Example:
 * g04 - ISEL-48279-AndreGomes, danielpina29, 48302-DiogoJesus
 * g05 - Henriquess19, JoaoMagalhaes23
 , username3
-* g06 - username1, username2, username3
+* g06 - 48358_DavidFerreira, 48357_Tomás Baptista, username3
 * g07 - username1, username2, username3
 * g00 - username1, username2, username3
 * g08 - alexmadeira23, miguelpalma125, tomasbarroso2000
