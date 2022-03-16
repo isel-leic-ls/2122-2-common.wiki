@@ -9,7 +9,7 @@ Example:
 * g05 - Henriquess19, JoaoMagalhaes23
 , username3
 * g06 - DavidFerreira-48358, tomasB2, username3
-* g07 - username1, username2, username3
+* g07 - ISEL-48362, Chqs17, miguelferreira
 * g00 - username1, username2, username3
 * g08 - alexmadeira23, miguelpalma125, tomasbarroso2000
 * g09 - username1, username2, username3
