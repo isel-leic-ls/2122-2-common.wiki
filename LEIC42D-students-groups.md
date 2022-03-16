@@ -11,5 +11,5 @@ Example:
 * g08 - Ricardo-Bernardino-dev, TiagoRibeiro47612, username3
 * g09 - username1, username2, username3
 * g10 - jorgepires46023, joaopinto339, rosariomachado
-* g11 - username1, username2, username3
+* g11 - Maicle72, tiagosilva46is, ACRae
 * g12 - username1, username2, username3
