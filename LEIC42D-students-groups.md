@@ -10,6 +10,6 @@ Example:
 * g07 - opracilop, psilva20019, username3
 * g08 - Ricardo-Bernardino-dev, TiagoRibeiro47612, username3
 * g09 - username1, username2, username3
-* g10 - jorgepires46023, joaopinto339, (Rosario)
+* g10 - jorgepires46023, joaopinto339, rosariomachado
 * g11 - username1, username2, username3
 * g12 - username1, username2, username3
