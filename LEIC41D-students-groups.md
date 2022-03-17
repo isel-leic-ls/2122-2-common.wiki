@@ -12,7 +12,7 @@ Example:
 * g07 - ISEL-48362, Chqs17, miguelferreira
 * g00 - username1, username2, username3
 * g08 - alexmadeira23, miguelpalma125, tomasbarroso2000
-* g09 - username1, username2, username3
+* g09 - tpurg, hakanutus, izabelaswiderska
 * g10 - username1, username2, username3
 * g11 - username1, username2, username3
 * g12 - username1, username2, username3
