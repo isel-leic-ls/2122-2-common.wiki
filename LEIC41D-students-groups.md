@@ -15,5 +15,5 @@ Example:
 * g09 - tpurg, hakanutus, izabelaswiderska
 * g10 - username1, username2, username3
 * g11 - username1, username2, username3
-* g12 - username1, username2, username3
+* g12 - michal-sar, bartekjacak, kacpermuszynski
 ---
