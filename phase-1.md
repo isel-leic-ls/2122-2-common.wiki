@@ -113,7 +113,7 @@ The following non-functional requirements will be highly valued.
 
 ## GuidelinesSuggestions forabout design and implementation ##
 
-Server application AaAt the **beginning** of the development, server application  should store the data in memory and development the solution should containstart with 4 files:
+At the **beginning** of the development, the server application  should store the data in memory and development the solution should start with 4 files:
 
 * <code>sports-server.kt</code> - file that constitutes the entry point to the server application
 * <code>sports-web-api.kt</code> - implementation of the HTTP routes that make up the REST API of the web application
@@ -131,7 +131,7 @@ During the development other files can (and should) be created, in order to stru
 
 ## Report
 
-The phase 1 delivery must include a technical report, in the wiki repository present in the repository `docs` folder, using the following [template]().
+The phase 1 delivery must include a technical report, in the wiki repository, using the following [template]().
 
 
 ## Delivery date
