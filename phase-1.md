@@ -34,7 +34,7 @@ Its development is divided into 4 phases, with incremental requirements publishe
 
 For each functionality, the corresponding HTTP *endpoint* must be defined. The description of the application API (i.e all application endpoints) must appear on the repository in an [OpenAPI](https://oai.github.io/Documentation/specification.html) file, named `docs/sports-api-spec.json` (or .yml). The repository must also contain the Postman collection export withof the with requests that validate the API, in a file named  `docs/sports-api-test.json`.
 
-In all create operations, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string (you can use UUID class from `java.util` package).
+In all create operations, a user token must be sent in the [Authorization header](https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization) using a Bearer Token. This token is generated at user creation, and consists of a UUID string (you can use UUID class from `java.util` package for ID generation).
 
 For phase 1, the management application must support the following operations.
 
