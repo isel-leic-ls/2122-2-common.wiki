@@ -123,7 +123,7 @@ At the **beginning** of the development, the server application  should store th
 The dependencies between these are as follows:
 
 <pre>
-sports-server.js -> sports-web-api.js -> sports-services.js -> sports-data-mem.kt                                                               
+sports-server.kt -> sports-web-api.kt -> sports-services.kt -> sports-data-mem.kt                                                               
 </pre>
 
 
