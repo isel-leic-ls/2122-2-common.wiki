@@ -38,7 +38,7 @@ In our Open-API specification, we highlight the following aspects:
 
 (_include a list of relevant issues or details in your specification_)
 
-### Best-Case Scenario Pipeline
+### Use-Case Scenario
 
 (_describe how a request goes through the different elements of your solution_)
 
