@@ -131,7 +131,7 @@ During the development other files can (and should) be created, in order to stru
 
 ## Report
 
-The phase 1 delivery must include a technical report, in the wiki repository, using the following [template]().
+The phase 1 delivery must include a technical report, in the wiki repository, using the following [template](Technical-Report-Template).
 
 
 ## Delivery date
