@@ -30,7 +30,7 @@ We highlight the following aspects of this model:
 
 ## Software organization
 
-### Open-API Specification
+### Open-API Specification ###
 
 (_include a link to the YAML file containing the Open-API Specification_)
 
