@@ -113,7 +113,7 @@ The following non-functional requirements will be highly valued.
 
 ## GuidelinesSuggestions forabout design and implementation ##
 
-At the **beginning** of the development, the server application  should store the data in memory and development the solution should start with 4 files:
+At the **beginning** of the development, the server application  should store the data in memory and the solution should start with 4 files:
 
 * <code>sports-server.kt</code> - file that constitutes the entry point to the server application
 * <code>sports-web-api.kt</code> - implementation of the HTTP routes that make up the REST API of the web application
