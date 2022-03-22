@@ -111,7 +111,7 @@ The following non-functional requirements will be highly valued.
 * Readability.
 * Testability, including on machines not belonging to the development team.
 
-## GuidelinesSuggestions forabout design and implementation ##
+## Guidelines about design and implementation ##
 
 At the **beginning** of the development, the server application  should store the data in memory and the solution should start with 4 files:
 
