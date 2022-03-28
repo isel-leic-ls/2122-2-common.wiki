@@ -115,10 +115,10 @@ The following non-functional requirements will be highly valued.
 
 At the **beginning** of the development, the server application  should store the data in memory and the solution should start with 4 files:
 
-* <code>sports-server.kt</code> - file that constitutes the entry point to the server application
-* <code>sports-web-api.kt</code> - implementation of the HTTP routes that make up the REST API of the web application
-* <code>sports-services.kt</code> - implementation of the logic of each of the application's functionalities
-* <code>sports-data-mem.kt</code> - access to data, stored in memory.
+* <code>SportsServer.kt</code> - file that constitutes the entry point to the server application
+* <code>SportsWebApi.kt</code> - implementation of the HTTP routes that make up the REST API of the web application
+* <code>SportsServices.kt</code> - implementation of the logic of each of the application's functionalities
+* <code>SportsDataMem.kt</code> - access to data, stored in memory.
 
 The dependencies between these are as follows:
 
