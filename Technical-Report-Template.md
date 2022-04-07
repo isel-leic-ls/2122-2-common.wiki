@@ -38,11 +38,11 @@ In our Open-API specification, we highlight the following aspects:
 
 (_include a list of relevant issues or details in your specification_)
 
-### Use-Case Scenario
+### Request Detalis
 
 (_describe how a request goes through the different elements of your solution_)
 
-(_describe the main classes/functions used internally in a request_)
+(_describe the relevant classes/functions used internally in a request_)
 
 (_describe how and where request parameters are validated_)
 
