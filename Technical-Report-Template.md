@@ -42,9 +42,9 @@ In our Open-API specification, we highlight the following aspects:
 
 (_describe how a request goes through the different elements of your solution_)
 
-(_describe each of the classes/files used internally by the request handlers_)
+(_describe the main classes/functions used internally in a request_)
 
-(_describe how and where command parameters are validated_)
+(_describe how and where request parameters are validated_)
 
 ### Connection Management
 
