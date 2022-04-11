@@ -1,4 +1,30 @@
+## Introduction ##
 
+This document describes the requirements for the second phase of the Software Laboratory project.
+
+## Requirements ##
+
+### Paging ###
+
+All Web API `GET` operations that return a sequence should support _paging_, i.e., the ability to return a subsequence from the overall sequence.
+This paging is defined by two parameters:
+
+* `limit` - length of the subsequence to return.
+* `skip` - start position of the subsequence to return.
+
+For example, the request `GET /users?skip=6&limit=3` returns the `users` subsequence starting at the seventh user and ending on the ninth user.
+
+### Additional Operations ###
+ 
+* Delete a set of activities, given the following additional information:
+  * `activities` - a set with the activities ids to remove 
+
+* Get the list of users that have an activity, given the following parameters:
+  * `sid` - sport's identifier
+  * `rid` - route's identifier
+
+The list should be sorted by activity duration.
+ 
 ### Single Page Application
 
 The main requirement for the second phase is the delivery of a [Single Page Application (SPA)](https://developer.mozilla.org/en-US/docs/Glossary/SPA) to provide a Web User Interface to the `GET` operations developed in the first phase.
