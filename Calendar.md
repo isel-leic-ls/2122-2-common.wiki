@@ -44,9 +44,10 @@ Weeks are considered to start on Monday and to end on Saturdays.
 
 - W9 - 02/05 - 07/05
   - Project demonstrations
-  - Evaluations
-
+  - DOM, events, etc.
+  
 - W10 - 09/05 - 14/05
+  - Evaluations
   - Phase 3.
 
 - W11 - 16/05 - 21/05 - Remote
