@@ -41,9 +41,6 @@ To launch application in developer machine
 * docker build -t `<name:x>` .
 * docker run -d -p 9000:8080 --env PORT=8080 `<name:x>`
 
-or after `heroku container:push...`
-
-* docker run -d -p 9000:8080 --env PORT=8080 `<image id>`
 
 ### Refactoring code
 
