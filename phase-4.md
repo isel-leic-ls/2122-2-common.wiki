@@ -29,6 +29,7 @@ Host the application on the [Heroku](https://www.heroku.com/).
 * On the application home page, provision the "Heroku Postgres" add-on using the "Hobby Dev - Free" plan.
   * Add a `JDBC_DATABASE_URL` environment variable to your heroku application, using the credentials available in heroku dashboard.
 * Create the tables in the heroku postgres database, use psql, pgAdmin or a similar tool.
+* On the command line, gradlew build
 * Install docker desktop
 * Add the Dockerfile to the the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2122-common-private/blob/main/Dockerfile)
 * On the command line, do `heroku container:login`.
