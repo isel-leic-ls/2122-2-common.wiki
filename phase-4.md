@@ -35,6 +35,15 @@ Host the application on the [Heroku](https://www.heroku.com/).
 * Create the docker image and push the image to the Heroku Registry, on the command line, do `heroku container:push web -a isel-ls-2122-2-g<número-do-grupo>`
 * On the command line, do `heroku container:release web -a isel-ls-2122-2-g<número-do-grupo>`
 
+To launch application in developer machine
+
+* docker build -t `<name:x>` .
+* docker run -d -p 9000:8080 --env PORT=8080 `<name:x>`
+
+or after `heroku container:push...`
+
+* docker run -d -p 9000:8080 --env PORT=8080 `<image id>`
+
 ### Refactoring code
 
 This phase should be used to critically review all code baseline, and refactoring to improve code quality should be a goal. 
