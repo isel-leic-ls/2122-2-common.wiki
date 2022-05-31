@@ -38,8 +38,8 @@ Host the application on the [Heroku](https://www.heroku.com/).
 
 To launch application in developer machine
 
-* docker build -t `<name:x>` .
-* docker run -d -p 9000:8080 --env PORT=8080 --env JDBC_DATABASE_URl="jdbc:postgresql://host.docker.internal/<database>?user=<username>&password=<password>"`<name:x>`
+* `docker build -t <name:x>` .
+* `docker run -d -p 9000:8080 --env PORT=8080 --env JDBC_DATABASE_URl="jdbc:postgresql://host.docker.internal/<database>?user=<username>&password=<password>"`<name:x>`
 
 
 ### Refactoring code
