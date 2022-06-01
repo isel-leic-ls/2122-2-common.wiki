@@ -31,7 +31,7 @@ Host the application on the [Heroku](https://www.heroku.com/).
 * Create the tables in the heroku postgres database, use psql, pgAdmin or a similar tool.
 * On the command line, `gradlew build`
 * Install docker desktop
-* Add the Dockerfile to the the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2122-common-private/blob/main/Dockerfile)
+* Add the Dockerfile to the the root of the group repository, this file should contain all the information to create the docker image, see our example [here](https://github.com/isel-leic-ls/2122-2-common/blob/main/Dockerfile)
 * On the command line, do `heroku container:login`.
 * Create the docker image and push the image to the Heroku Registry, on the command line, do `heroku container:push web -a isel-ls-2122-2-<turma>-g<número-do-grupo>`
 * On the command line, do `heroku container:release web -a isel-ls-2122-2-<turma>-g<número-do-grupo>`
