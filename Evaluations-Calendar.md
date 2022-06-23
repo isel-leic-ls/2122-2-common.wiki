@@ -1,6 +1,6 @@
 # Final evaluation calendar ("discussões")
 
-## Wednesday - 2020/07/06
+## Wednesday, 2020/07/06
 
 * 10:00-11:30 - Grupo 3 - LEIC41D 
 * 11:30-12:30 - Grupo 09 - LEIC41D
