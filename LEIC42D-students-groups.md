@@ -7,7 +7,7 @@ Example:
 * g04 - franciscocostalap, TeoPienescu, TiagoJFil
 * g05 - RaulVonSantos, someunknownguy, NunoBartolomeu
 * g06 - tiagorocha18, silva137, joaoRocha47196
-* g07 - opracilop, psilva20019, username3
+* g07 - opracilop, psilva20019
 * g08 - Ricardo-Bernardino-dev, TiagoRibeiro47612, username3
 * g10 - jorgepires46023, joaopinto339, rosariomachado
 * g11 - Maicle72, tiagosilva46is, ACRae
