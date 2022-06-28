@@ -36,6 +36,6 @@
 ## LEIC41N, 2022/07/18
 
 * 18:30-20:00 - Grupo 1 - LEIC41N
-* 20:00-21:00 - Grupo 2 - LEIC41N
+* 20:00-21:00 - Grupo 4 - LEIC41N
 * 21:00-22:00 - Grupo 3 - LEIC41N
-* 22:00-23:00 - Grupo 4 - LEIC41N
+* 22:00-23:00 - Grupo 2 - LEIC41N
