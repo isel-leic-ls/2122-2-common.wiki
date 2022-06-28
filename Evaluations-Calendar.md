@@ -21,7 +21,6 @@
 * 10:30-12:00 - Grupo 4 - LEIC42D
 * 12:00-13:30 - Grupo 6 - LEIC41D
 * 14:00-15:30 - Grupo 5 - LEIC42D
-* 15:30-16:30 - Grupo 7 - LEIC41D
 * 16:30-18:00 - Grupo 6 - LEIC42D
 
 ## Wednesday, 2022/07/13
@@ -30,7 +29,8 @@
 * 10:30-11:30 - Grupo 7 - LEIC42D
 * 12:00-13:00 - Grupo 8 - LEIC42D
 * 14:00-15:30 - Grupo 10 - LEIC42D
-* 15:30-17:00 - Grupo 11 - LEIC41D
+* 15:30-17:00 - Grupo 11 - LEIC42D
+* 17:00-18:00 - Grupo 7 - LEIC41D
 
 
 ## LEIC41N, 2022/07/18
