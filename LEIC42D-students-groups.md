@@ -11,4 +11,3 @@ Example:
 * g08 - Ricardo-Bernardino-dev, TiagoRibeiro47612
 * g10 - jorgepires46023, joaopinto339, rosariomachado
 * g11 - Maicle72, tiagosilva46is, ACRae
-* g12 - RicardoPinto26, Francisco-Medeiros00, Luis-Macario
